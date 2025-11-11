@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>EXAMEN PARCIAL 1 - Panel</title>
+
+  <!-- === Bootstrap 5 principal === -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- === Font Awesome + fuentes + estilos del tema === -->
+  <link href="../../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com/css?family=Nunito:200,300,400,600,700,800,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto+Mono:400,700&display=swap" rel="stylesheet">
+  <link href="../../css/sb-admin-2.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+  <div id="wrapper">
+ <!-- ===== Sidebar ===== -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="../../index.html">
+                <div class="sidebar-brand-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">PARTE II</div>
+            </a>
+
+            <hr class="sidebar-divider my-0">
+
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo01/index.html">
+                    <i class="fas fa-fw fa-comment-alt"></i>
+                    <span>Tooltip and Popover</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo02/index.html">
+                    <i class="fas fa-fw fa-sliders-h"></i>
+                    <span>Slider</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo03/index.html">
+                    <i class="fas fa-fw fa-crosshairs"></i>
+                    <span>Scrollspy</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo04/index.html">
+                    <i class="fas fa-fw fa-stream"></i>
+                    <span>Megamenu</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo05/index.html">
+                    <i class="fas fa-fw fa-tasks"></i>
+                    <span>Progress Bar</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo06/index.html">
+                    <i class="fas fa-fw fa-list-ul"></i>
+                    <span>List</span>
+                </a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-columns"></i>
+                    <span>Panel</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Grupo08/index.html">
+                    <i class="fas fa-fw fa-certificate"></i>
+                    <span>Badge</span>
+                </a>
+            </li>
+        </ul>
+        <!-- ===== End Sidebar ===== -->
+
+    <div id="content-wrapper" class="d-flex flex-column">
+      <div id="content"> 
+        <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+          <div class="navbar-center">EXAMEN PARCIAL 1</div>
+        </nav>
+
+        <!-- ===== Contenido principal ===== -->
+        <div class="container-fluid">
+          <h1 class="h3 mb-4 text-center">PANEL - GRUPO 07</h1>
+
+        <!-- CARD TEÓRICA -->
+        <div class="card shadow mb-4">
+          <div class="card-header py-3 bg-purple">
+            <h5 class="m-0 fw-bold">Paneles en Bootstrap</h5>
+          </div>
+          <div class="card-body">
+            <p>
+              Los <strong>paneles en Bootstrap</strong> fueron un componente introducido en las versiones 3.x del framework, diseñados para mostrar contenido dentro de recuadros con bordes, encabezados y pies de sección. 
+              Su estructura básica se componía de tres partes principales: <code>.panel-heading</code> para el título o encabezado, <code>.panel-body</code> para el contenido principal, y <code>.panel-footer</code> para la parte inferior opcional.
+            </p>
+
+            <p>
+              Bootstrap ofrecía distintos <strong>tipos de paneles</strong> mediante clases de contexto como <code>.panel-default</code>, <code>.panel-primary</code>, <code>.panel-success</code>, <code>.panel-info</code>, <code>.panel-warning</code> y <code>.panel-danger</code>, 
+              las cuales permitían identificar visualmente la importancia o el estado del contenido (por ejemplo, información, advertencia o error).
+            </p>
+
+            <p>
+              Estos paneles fueron muy utilizados hasta <strong>Bootstrap 3</strong>, pero a partir de <strong>Bootstrap 4</strong> fueron reemplazados por los <strong>componentes de tarjetas</strong> (<code>.card</code>). 
+              El cambio se debió a que las tarjetas ofrecen una estructura más flexible, moderna y adaptable a diferentes tamaños de pantalla, además de simplificar el código y unificar estilos para mostrar contenido con encabezado, cuerpo, pie, imágenes o listas dentro de un mismo componente.
+            </p>
+
+          </div>
+        </div>
+
+          <!-- CARD CON VIDEO LOCAL -->
+          <div class="card shadow mb-4">
+            <div class="card-header py-3 bg-purple-light text-white">
+              <h5 class="m-0 fw-bold">Video de Paneles en Bootstrap</h5>
+            </div>
+            <div class="card-body text-center">
+              <div class="ratio ratio-16x9">
+                <video controls class="rounded shadow w-100">
+                  <source src="video/Paneles.mp4" type="video/mp4">
+                  Tu navegador no soporta la reproducción de videos HTML5.
+                </video>
+              </div>
+            </div>
+          </div>
+
+<!-- CONTENEDOR: EJEMPLO 1 DEL VIDEO -->
+<div class="card shadow mb-5">
+  <div class="card-header py-3 bg-purple-light text-white">
+    <h4 class="m-0 fw-bold">Ejemplos del video de Paneles en Bootstrap</h4>
+  </div>
+
+  <div class="card-body">
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 1</h6>
+      
+      </div>
+
+      <div class="card-body text-center">
+        <h5 class="fw-bold">Panel básico</h5>
+        <p>Un panel básico <code>panel panel-default</code> es una estructura con bordes y relleno que encapsula contenido.</p>
+        <!-- Imagen de ejemplo -->
+        <img src="img/ejemplo1.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+        <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+        <ul class="text-start mt-3">
+          <li><code>.panel panel-default</code>: crea un panel básico con borde y fondo gris claro.</li>
+          <li><code>.panel-body</code>: contiene el contenido principal del panel, como texto o elementos visuales.</li>
+        </ul>
+
+
+        <!-- Botones -->
+            <button class="btn btn-dark" onclick="mostrarPanelEjemplo1()">Ejecutar</button>
+            <button class="btn btn-secondary" onclick="ocultarPanelEjemplo1()">RESETEAR</button>
+            <div id="panelEjemplo1" class="mt-4"></div>
+      </div>
+    </div>
+
+<!-- =============================== -->
+<!-- EJEMPLO 2 DEL VIDEO -->
+<!-- =============================== -->
+<div class="card shadow mb-4">
+  <div class="card-header">
+    <h6 class="m-0 fw-bold">Ejemplo 2</h6>
+  </div>
+
+  <div class="card-body text-center">
+    <h5 class="fw-bold">Panel con título</h5>
+    <p>
+      Este ejemplo muestra un panel con encabezado usando 
+      <code>.panel-heading</code> y <code>.panel-title</code> 
+      que permite mostrar un título o descripción corta.
+    </p>
+    <img src="img/ejemplo2.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo2.1.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+    <ul class="text-start">
+      <li><code>.panel panel-default</code>: crea un panel básico con borde y fondo gris claro.</li>
+      <li><code>.panel-heading</code>: agrega un encabezado superior al panel.</li>
+      <li><code>.panel-title</code>: define el texto del título dentro del encabezado.</li>
+      <li><code>.panel-body</code>: contiene el contenido principal del panel.</li>
+    </ul>
+
+    <button class="btn btn-dark" onclick="mostrarPanelEjemplo2()">EJECUTAR</button>
+    <button class="btn btn-secondary" onclick="ocultarPanelEjemplo2()">RESETEAR</button>
+    <div id="panelEjemplo2" class="mt-4"></div>
+  </div>
+</div>
+
+<!-- =============================== -->
+<!-- EJEMPLO 3: PANEL CON FOOTER -->
+<!-- =============================== -->
+<div class="card shadow mb-4">
+  <div class="card-header">
+    <h6 class="m-0 fw-bold">Ejemplo 3</h6>
+  </div>
+
+  <div class="card-body text-center">
+    <h5 class="fw-bold">Panel con Footer</h5>
+    <p>
+      Este ejemplo muestra cómo agregar un pie de página usando 
+      <code>.panel-footer</code>, ideal para colocar notas, botones o información adicional al final del panel.
+    </p>
+    <img src="img/ejemplo3.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+
+    <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+    <ul class="text-start">
+      <li><code>.panel panel-default</code>: crea un panel básico con borde y fondo gris claro.</li>
+      <li><code>.panel-body</code>: contiene el contenido central.</li>
+      <li><code>.panel-footer</code>: agrega una sección inferior de pie de página con tono más claro.</li>
+    </ul>
+
+    <button class="btn btn-dark" onclick="mostrarPanelEjemplo3()">EJECUTAR</button>
+    <button class="btn btn-secondary" onclick="ocultarPanelEjemplo3()">RESETEAR</button>
+    <div id="panelEjemplo3" class="mt-4"></div>
+  </div>
+</div>
+
+
+<!-- =============================== -->
+<!-- EJEMPLO 4: PANELES CONTEXTUALES -->
+<!-- =============================== -->
+<div class="card shadow mb-4">
+  <div class="card-header">
+    <h6 class="m-0 fw-bold">Ejemplo 4</h6>
+  </div>
+
+  <div class="card-body text-center">
+    <h5 class="fw-bold">Paneles contextuales</h5>
+    <p>
+      Los paneles contextuales permiten aplicar distintos colores de borde y encabezado 
+      para transmitir el estado del contenido (principal, éxito, información, advertencia, peligro).
+    </p>
+    <img src="img/ejemplo4.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo4.5.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo4.3.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo4.2.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo4.1.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+
+
+    <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+    <ul class="text-start">
+      <li><code>.panel-primary</code>: indica el panel principal o destacado.</li>
+      <li><code>.panel-success</code>: representa éxito o acción correcta.</li>
+      <li><code>.panel-info</code>: muestra información neutra o adicional.</li>
+      <li><code>.panel-warning</code>: advierte sobre precauciones.</li>
+      <li><code>.panel-danger</code>: señala errores o alertas.</li>
+    </ul>
+
+    <button class="btn btn-dark" onclick="mostrarPanelEjemplo4()">EJECUTAR</button>
+    <button class="btn btn-secondary" onclick="ocultarPanelEjemplo4()">RESETEAR</button>
+    <div id="panelEjemplo4" class="mt-4"></div>
+  </div>
+</div>
+
+<!-- =============================== -->
+<!-- EJEMPLO 5: PANELES CON TABLAS -->
+<!-- =============================== -->
+<div class="card shadow mb-4">
+  <div class="card-header">
+    <h6 class="m-0 fw-bold">Ejemplo 5</h6>
+  </div>
+
+  <div class="card-body text-center">
+    <h5 class="fw-bold">Panel con tablas</h5>
+    <p>
+      Este panel integra una <code>.table</code> dentro de su estructura, ideal para mostrar datos organizados.
+      Se combina con <code>.panel-heading</code> y <code>.panel-body</code> para mantener el formato clásico.
+    </p>
+    <img src="img/ejemplo5.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo5.1.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+
+    <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+    <ul class="text-start">
+      <li><code>.panel-primary</code>: indica el panel principal o destacado.</li>
+      <li><code>.panel-heading</code>: muestra el título o descripción del panel.</li>
+      <li><code>.panel-body</code>: contiene el texto o elementos principales.</li>
+      <li><code>.table</code>: estructura los datos en filas y columnas con bordes suaves.</li>
+    </ul>
+
+    <button class="btn btn-dark" onclick="mostrarPanelEjemplo5()">EJECUTAR</button>
+    <button class="btn btn-secondary" onclick="ocultarPanelEjemplo5()">RESETEAR</button>
+    <div id="panelEjemplo5" class="mt-4"></div>
+  </div>
+</div>
+
+<!-- =============================== -->
+<!-- EJEMPLO 6: PANEL CON LISTAS -->
+<!-- =============================== -->
+<div class="card shadow mb-4">
+  <div class="card-header">
+    <h6 class="m-0 fw-bold">Ejemplo 6</h6>
+  </div>
+
+  <div class="card-body text-center">
+    <h5 class="fw-bold">Panel con listas de elementos</h5>
+    <p>
+      Este ejemplo muestra un panel con un grupo de listas usando 
+      <code>.list-group</code> y <code>.list-group-item</code> para representar 
+      elementos dentro del panel y un <code>badge</code> para indicar cantidades o notificaciones.
+    </p>
+    <img src="img/ejemplo5.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    <img src="img/ejemplo6.jpg" alt="Ejemplo visual de panel Bootstrap" class="ejemplo-img" style="max-width: 80%;"> <br>
+    
+
+    <h6 class="mt-3 fw-bold">Explicación del código:</h6>
+    <ul class="text-start">
+      <li><code>.panel-primary</code>: indica el panel principal o destacado.</li>
+      <li><code>.panel-heading</code>: muestra el encabezado superior del panel.</li>
+      <li><code>.panel-body</code>: contiene texto descriptivo o contenido adicional.</li>
+      <li><code>.list-group</code>: define una lista vertical de elementos estructurados.</li>
+      <li><code>.list-group-item</code>: representa cada elemento de la lista.</li>
+      <li><code>.badge</code>: muestra un contador o notificación asociada a cada elemento.</li>
+    </ul>
+
+    <button class="btn btn-dark" onclick="mostrarPanelEjemplo6()">EJECUTAR</button>
+    <button class="btn btn-secondary" onclick="ocultarPanelEjemplo6()">RESETEAR</button>
+    <div id="panelEjemplo6" class="mt-4"></div>
+  </div>
+</div>
+  </div>
+</div>
+
+<!-- CONTENEDOR GENERAL DE PANELES -->
+<div class="card shadow mb-5">
+  <div class="card-header py-3 bg-purple-light text-white">
+    <h4 class="m-0 fw-bold">Ejemplos Prácticos de Paneles en Bootstrap</h4>
+  </div>
+
+  <div class="card-body">
+
+    <!-- Panel básico -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 1: Panel básico</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo se uso la etiqueta <code>panel panel-default</code> para definir el contenedor estandar y se utilizo <code>panel-body</code> para la informacion del panel.</p>
+        <strong>Código</strong>
+        <pre><code>&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-body"&gt;
+    Aquí puedes ver los últimos mensajes recibidos en tu bandeja de entrada.
+    Revisa las notificaciones marcadas y responde a los usuarios pendientes.
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelBasico()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelBasico()">RESETEAR</button>
+        <div id="panelExample" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Panel con título -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 2: Panel con título</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo, se crearon dos paneles, uno usando un encabezado superior <code>.panel-heading</code> que permite mostrar un título o descripción corta.
+        Y el otro un <code>.panel-title</code> para el título principal.</p>
+        <strong>Código</strong>
+        <pre><code>&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;Estado del Servidor&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Este panel muestra información actual sobre el rendimiento del servidor, 
+      incluyendo su tiempo de actividad, uso de recursos y disponibilidad de servicios. 
+      Permite monitorear el sistema y detectar posibles fallos o sobrecargas.&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                  <pre><code>&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;Monitoreo del Sistema&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Este panel presenta métricas en tiempo real como el uso de CPU, memoria RAM y ancho de banda de red. 
+      Es útil para los administradores que desean supervisar el estado general del sistema o una aplicación específica&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelTitulo()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelTitulo()">RESETEAR</button>
+        <div id="panelConTitulo" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Panel con footer -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 3: Panel con pie de página</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo se utiliza la clase <code>.panel-footer</code> para mostrar información adicional.</p>
+        <strong>Código</strong>
+        <pre><code>
+          &lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-body"&gt;El sistema ha completado correctamente la actualización de seguridad. 
+  Todos los servicios se encuentran operativos y funcionando con normalidad. Se recomienda realizar una copia de 
+  seguridad antes de aplicar nuevas configuraciones.&lt;/div&gt;
+  &lt;div class="panel-footer"&gt;Última actualización: 10 de noviembre de 2025 — Administrador del sistema&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelFooter()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelFooter()">RESETEAR</button>
+        <div id="panelConFooter" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Paneles contextuales -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 4: Paneles contextuales</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo se utilizaron clases como <code>.panel-primary</code>, <code>.panel-success</code>, <code>.panel-info</code>, <code>.panel-warning</code> y <code>.panel-danger</code> para aplicar colores según su propósito.</p>
+        <strong>Código</strong>
+        <pre style="margin-top:0px;"><code>&lt;div class="panel panel-primary"&gt;
+  &lt;div class="panel-heading"&gt;
+    Estado del Sistema
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    El servidor principal se encuentra operativo y estable. Todos los servicios esenciales, incluyendo la base de datos y las APIs, responden con 
+    normalidad. Este panel refleja la información más importante del sistema en tiempo real.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+<pre><code>
+&lt;div class="panel panel-success"&gt;
+  &lt;div class="panel-heading"&gt;
+    Respaldo Completado
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    La copia de seguridad del sistema se realizó correctamente a las 03:00 AM. 
+    Todos los archivos y registros críticos fueron almacenados en el servidor de respaldo sin errores detectados. 
+    Es recomendable mantener esta rutina diaria.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+<pre><code>
+&lt;div class="panel panel-info"&gt;
+  &lt;div class="panel-heading"&gt;
+    Actualización Disponible
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Se ha liberado una nueva versión del software de gestión. 
+    Incluye mejoras en el rendimiento del procesador de datos y una interfaz optimizada 
+    para los administradores del sistema.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+<pre><code>
+&lt;div class="panel panel-warning"&gt;
+  &lt;div class="panel-heading"&gt;
+    Alerta de Espacio en Disco
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    El almacenamiento del servidor ha alcanzado el 85% de su capacidad. 
+    Se recomienda eliminar archivos temporales o ampliar el volumen asignado 
+    para evitar interrupciones en el servicio.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+<pre><code>
+&lt;div class="panel panel-danger"&gt;
+  &lt;div class="panel-heading"&gt;
+    Fallo Crítico Detectado
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Se ha producido un error en el módulo de autenticación del sistema. 
+    Algunos usuarios podrían experimentar dificultades al iniciar sesión. 
+    El equipo técnico ya está trabajando en la restauración del servicio.
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelContextual()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelContextual()">RESETEAR</button>
+        <div id="panelContextual" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Panel con tabla -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 5: Panel con tablas (con cuerpo)</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo se uso la clase <code>.table</code> para mostrar una tabla dentro del cuerpo del panel.</p>
+        <strong>Código</strong>
+  
+         <pre><code>
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-heading"&gt;Lista de Desarrolladores del Sistema&lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Organizar usuarios según su nombre, apellido y nombre de usuario en plataformas de desarrollo.
+  &lt;/div&gt;
+
+  &lt;table class="table"&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;#&lt;/th&gt;
+        &lt;th&gt;Nombre&lt;/th&gt;
+        &lt;th&gt;Apellido&lt;/th&gt;
+        &lt;th&gt;Nombre de usuario&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;1&lt;/td&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+        &lt;td&gt;Pérez&lt;/td&gt;
+        &lt;td&gt;@aperez_dev&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;2&lt;/td&gt;
+        &lt;td&gt;Carlos&lt;/td&gt;
+        &lt;td&gt;Jiménez&lt;/td&gt;
+        &lt;td&gt;@cjimenez_code&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;3&lt;/td&gt;
+        &lt;td&gt;María&lt;/td&gt;
+        &lt;td&gt;Torres&lt;/td&gt;
+        &lt;td&gt;@mtorres_ai&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;4&lt;/td&gt;
+        &lt;td&gt;Jorge&lt;/td&gt;
+        &lt;td&gt;Ramírez&lt;/td&gt;
+        &lt;td&gt;@jramirez_db&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;5&lt;/td&gt;
+        &lt;td&gt;Lucía&lt;/td&gt;
+        &lt;td&gt;Morales&lt;/td&gt;
+        &lt;td&gt;@lmorales_web&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+</code></pre>
+ 
+        <button class="btn btn-dark" onclick="mostrarPanelTabla()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelTabla()">RESETEAR</button>
+        <div id="panelConTabla" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Panel con tabla sin cuerpo -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 6: Panel con tabla sin cuerpo</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este caso, la tabla se coloca justo después del encabezado sin <code>.panel-body</code>.</p>
+        <strong>Código</strong>
+        <pre><code>
+  &lt;div class="panel panel-info"&gt;
+  &lt;div class="panel-heading"&gt;Listado de Proyectos Activos&lt;/div&gt;
+
+  &lt;table class="table"&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;#&lt;/th&gt;
+        &lt;th&gt;Proyecto&lt;/th&gt;
+        &lt;th&gt;Responsable&lt;/th&gt;
+        &lt;th&gt;Estado&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;1&lt;/td&gt;
+        &lt;td&gt;Sistema de Inventario&lt;/td&gt;
+        &lt;td&gt;Carlos Jiménez&lt;/td&gt;
+        &lt;td&gt;En desarrollo&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;2&lt;/td&gt;
+        &lt;td&gt;Plataforma de Aprendizaje Online&lt;/td&gt;
+        &lt;td&gt;María Torres&lt;/td&gt;
+        &lt;td&gt;En pruebas&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;3&lt;/td&gt;
+        &lt;td&gt;Aplicación Móvil de Ventas&lt;/td&gt;
+        &lt;td&gt;Jorge Ramírez&lt;/td&gt;
+        &lt;td&gt;En producción&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;4&lt;/td&gt;
+        &lt;td&gt;Sistema de Monitoreo IoT&lt;/td&gt;
+        &lt;td&gt;Lucía Morales&lt;/td&gt;
+        &lt;td&gt;Planificación&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;5&lt;/td&gt;
+        &lt;td&gt;Portal de Reportes Financieros&lt;/td&gt;
+        &lt;td&gt;Ana Pérez&lt;/td&gt;
+        &lt;td&gt;Completado&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+          </code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelTablaSimple()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelTablaSimple()">RESETEAR</button>
+        <div id="panelConTablaSimple" class="mt-4"></div>
+      </div>
+    </div>
+
+    <!-- Panel con lista -->
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold">Ejemplo 7: Panel con grupos de listas</h6>
+      </div>
+      <div class="card-body">
+        <strong>Explicación del código:</strong>
+        <p>En este ejemplo se utiliza la clase <code>.list-group</code> para mostrar una lista dentro del panel,
+        dentro de cada elemento de la lista se usa <code>.list-group-item</code>.
+          Además de <code>badge</code> para indicar notificaciones o cantidades.</p>
+        <strong>Código</strong>
+        <pre><code>
+  &lt;div class="panel-heading"&gt;&lt;strong&gt;Actividad del Sistema&lt;/strong&gt;&lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    &lt;p&gt;El sistema ha registrado las últimas acciones ejecutadas por los usuarios. 
+    Este resumen muestra la actividad reciente, incluyendo procesos, conexiones y notificaciones 
+    relacionadas con el rendimiento general del servidor.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;ul class="list-group"&gt;
+    &lt;li class="list-group-item"&gt;Conexiones activas &lt;span class="badge"&gt;32&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Procesos en ejecución &lt;span class="badge"&gt;45&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Consultas a la base de datos &lt;span class="badge"&gt;120&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Notificaciones enviadas &lt;span class="badge"&gt;27&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Tareas completadas &lt;span class="badge"&gt;18&lt;/span&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+          </code></pre>
+        <button class="btn btn-dark" onclick="mostrarPanelListGroup()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarPanelListGroup()">RESETEAR</button>
+        <div id="panelConListGroup" class="mt-4"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- =============================== -->
+<!-- CONTENEDOR: EJERCICIO ADICIONAL -->
+<!-- =============================== -->
+<div class="card shadow mb-5">
+  <div class="card-header py-3 bg-purple-light text-white">
+    <h4 class="m-0 fw-bold">Ejercicio Adicional</h4>
+  </div>
+
+  <div class="card-body">
+    <div class="card shadow mb-4">
+      <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold"> Paneles Aplicados en Bootstrap 3</h6>
+      </div>
+
+      <div class="card-body">
+        <p>
+          En este ejercicio se presentan distintos tipos de <strong>paneles de Bootstrap 3</strong>, 
+          utilizados para organizar y mostrar información dentro de contenedores con bordes, encabezados, cuerpos y pies de página.
+          Cada panel demuestra una de las variantes disponibles: básicos, con tabla, sin cuerpo, con listas, y contextuales (de colores).
+        </p>
+
+        <strong>Código aplicado dentro del iframe:</strong>
+<pre><code>&lt;!-- ===== Fila 4: Panel con tabla ===== --&gt;
+&lt;div class="panel panel-success"&gt;
+  &lt;div class="panel-heading"&gt;
+    &lt;h3 class="panel-title"&gt;Integrantes del Grupo 2&lt;/h3&gt;
+  &lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    &lt;p&gt;Este panel combina un encabezado, un cuerpo descriptivo y una tabla integrada.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;table class="table table-bordered text-center"&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th&gt;#&lt;/th&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Apellido&lt;/th&gt;&lt;th&gt;Correo&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;Alisson&lt;/td&gt;&lt;td&gt;Cuenca&lt;/td&gt;&lt;td&gt;ancuenca@espe.edu.ec&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;Stalin&lt;/td&gt;&lt;td&gt;Roche&lt;/td&gt;&lt;td&gt;sfroche@espe.edu.ec&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;div class="panel-footer"&gt;
+    Panel elaborado por Grupo 2 — NRC 29922
+  &lt;/div&gt;
+&lt;/div&gt;
+
+<p><strong>Explicación:</strong> Este panel usa <code>.panel-success</code> para mostrar una tabla validada con encabezado, cuerpo descriptivo y pie de autoría.</p>
+
+<div class="text-center mt-3">
+  <img src="img/Fila4.png" alt="Panel con tabla" class="img-fluid shadow-sm rounded" style="max-width:80%; margin-top:8px;">
+</div>
+
+&lt;!-- ===== Fila 5: Paneles y body ===== --&gt;
+
+&lt;!-- Panel básico --&gt;
+&lt;div class="panel panel-default"&gt;
+  &lt;div class="panel-body"&gt;
+    Este panel básico usa solo <code>.panel-body</code> sin encabezado ni pie.
+    Es ideal para mostrar información breve o mensajes dentro de un contenedor simple.
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Panel con tabla sin cuerpo --&gt;
+&lt;div class="panel panel-info"&gt;
+  &lt;div class="panel-heading"&gt;&lt;strong&gt;Listado de Proyectos Activos&lt;/strong&gt;&lt;/div&gt;
+  &lt;table class="table table-bordered text-center"&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th&gt;#&lt;/th&gt;&lt;th&gt;Proyecto&lt;/th&gt;&lt;th&gt;Responsable&lt;/th&gt;&lt;th&gt;Estado&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;Sistema de Inventario&lt;/td&gt;&lt;td&gt;Carlos Jiménez&lt;/td&gt;&lt;td&gt;En desarrollo&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;Plataforma de Aprendizaje&lt;/td&gt;&lt;td&gt;María Torres&lt;/td&gt;&lt;td&gt;En pruebas&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+  &lt;div class="panel-footer"&gt;Panel sin cuerpo: la tabla se muestra directamente bajo el encabezado.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Panel con lista de grupo --&gt;
+&lt;div class="panel panel-warning"&gt;
+  &lt;div class="panel-heading"&gt;&lt;strong&gt;Actividad del Sistema&lt;/strong&gt;&lt;/div&gt;
+  &lt;div class="panel-body"&gt;
+    Muestra la actividad reciente, procesos y conexiones del sistema.
+  &lt;/div&gt;
+  &lt;ul class="list-group"&gt;
+    &lt;li class="list-group-item"&gt;Conexiones activas &lt;span class="badge"&gt;32&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Procesos en ejecución &lt;span class="badge"&gt;45&lt;/span&gt;&lt;/li&gt;
+    &lt;li class="list-group-item"&gt;Consultas a la base de datos &lt;span class="badge"&gt;120&lt;/span&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;div class="panel-footer"&gt;Panel con listas (.list-group) y contadores (.badge).&lt;/div&gt;
+&lt;/div&gt;
+
+<p><strong>Explicación:</strong> Esta fila incluye un panel básico, uno con tabla sin cuerpo y otro con listas, mostrando variaciones de estructura y propósito.</p>
+
+<div class="text-center mt-3">
+  <img src="img/fila5.1.png" alt="Panel con tabla" class="img-fluid shadow-sm rounded" style="max-width:80%; margin-top:8px;">
+</div>
+
+<div class="text-center mt-3">
+  <img src="img/fila5.2.png" alt="Panel con tabla" class="img-fluid shadow-sm rounded" style="max-width:80%; margin-top:8px;">
+</div>
+
+&lt;!-- ===== Fila 6: Paneles contextuales ===== --&gt;
+&lt;div class="panel panel-success"&gt;
+  &lt;div class="panel-heading"&gt;Estado del Proyecto&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Todos los módulos se encuentran operativos y verificados. Pruebas completadas exitosamente.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="panel panel-warning"&gt;
+  &lt;div class="panel-heading"&gt;Advertencia del Sistema&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Algunos formularios presentan lentitud. Se recomienda optimizar consultas a la base de datos.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="panel panel-info"&gt;
+  &lt;div class="panel-heading"&gt;Información del Equipo&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Grupo 2 — NRC 29922. Proyecto académico de Tecnologías Web desarrollado en la ESPE.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="panel panel-danger"&gt;
+  &lt;div class="panel-heading"&gt;Alerta Crítica&lt;/div&gt;
+  &lt;div class="panel-body"&gt;Falla al conectar con el servidor de respaldo FTP. Verificar credenciales y puerto 21.&lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+
+<p><strong>Explicación:</strong> Los paneles contextuales aplican colores según su propósito: <code>success</code> para éxito, <code>warning</code> para advertencia, <code>info</code> para información general y <code>danger</code> para errores críticos.</p>
+
+<div class="text-center mt-3">
+  <img src="img/fila6.png" alt="Panel con tabla" class="img-fluid shadow-sm rounded" style="max-width:80%; margin-top:8px;">
+</div>
+
+
+        <strong>Explicación general:</strong>
+        <ul>
+          <li><code>.panel</code>: contenedor principal de Bootstrap 3 para agrupar contenido con bordes y fondos.</li>
+          <li><code>.panel-default / .panel-success / .panel-info / .panel-warning / .panel-danger</code>: 
+            determinan el color contextual del panel según el tipo de mensaje.</li>
+          <li><code>.panel-heading</code>: cabecera superior del panel, donde se ubican títulos o encabezados.</li>
+          <li><code>.panel-body</code>: cuerpo principal que contiene texto, tablas o componentes internos.</li>
+          <li><code>.panel-footer</code>: sección inferior, útil para notas o créditos.</li>
+          <li><code>.table</code>: permite mostrar información tabular integrada dentro del panel.</li>
+          <li><code>.list-group</code> y <code>.badge</code>: agregan listas y contadores de notificaciones dentro del panel.</li>
+        </ul>
+
+        <!-- Contenedor donde se mostrará el iframe -->
+        <div id="resultadoPanel" class="mt-4"></div>
+
+        <!-- Botones -->
+        <button class="btn btn-dark" onclick="mostrarEjercicioPanel()">Ejecutar</button>
+        <button class="btn btn-secondary" onclick="ocultarEjercicioPanel()">RESETEAR</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+        
+       </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- === JS Bootstrap 5 === -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
